@@ -1,10 +1,12 @@
-- Download [release](https://github.com/OHNLP/Backbone/releases/tag/v1.0.0), unzip 
+1. Download the `Backbone.-.COVID19Packaged.zip` from [release](https://github.com/OHNLP/Backbone/releases/tag/v1.0.0), and unzip it. 
 
-- Copy MedTagger Jar into folder, IE dir into resources.  
+1. `cd Backbone`, and you have entered the work directory. 
 
-- Download JSON configuration file (git repo URL) 
-  - Copy config file name into `run_pipeline_local.bat`
+1. Copy MedTagger Jar into folder, IE dir into resources.  
 
-- Run `package modeules_and_configs.bat` to recompile the change.
+1. Download JSON configuration file (git repo URL) 
+    - Copy config file name into `run_pipeline_local.bat`
 
-- Look into `out` of the working directory for the NLP results. 
+1. Run `package modeules_and_configs.bat` to recompile the change.
+
+1. Look into `out` of the working directory for the NLP results. 
